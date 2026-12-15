@@ -75,3 +75,16 @@ custom:
     secretKey: ${CUSTOM__JWT__SECRET_KEY}
   accessToken:
     expirationSeconds: 1200 # 20분
+  notProdMembers:
+    - username: KAKAO__sample1
+      apiKey: sample-kakao
+      nickname: 카카오 샘플
+      profileImgUrl: /globe.svg
+    - username: GOOGLE__sample2
+      apiKey: sample-google
+      nickname: 구글 샘플
+      profileImgUrl: /globe.svg
+    - username: NAVER__sample3
+      apiKey: sample-naver
+      nickname: 네이버 샘플
+      profileImgUrl: /globe.svg
