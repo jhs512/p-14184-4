@@ -41,6 +41,16 @@ public class CustomOAuth2UserService extends DefaultOAuth2UserService {
                 nickname = (String) attributesProperties.get("nickname");
                 profileImgUrl = (String) attributesProperties.get("profile_image");
             }
+            case "NAVER" -> {
+                Map<String, Object> attributes = oAuth2User.getAttributes();
+                if (!(attributes.get("response") instanceof Map<?, ?> attributesProperties)) {
+                    throw new OAuth2AuthenticationException("invalid_user_info_response");
+                }
+
+                oauthUserId = (String) attributesProperties.get("id");
+                nickname = (String) attributesProperties.get("nickname");
+                profileImgUrl = (String) attributesProperties.get("profile_image");
+            }
             case "GOOGLE" -> {
                 Map<String, Object> attributes = oAuth2User.getAttributes();
 
