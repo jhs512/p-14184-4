@@ -312,9 +312,9 @@ export interface components {
             /** Format: date-time */
             modifyDate: string;
             name: string;
-            username: string;
             isAdmin: boolean;
             profileImgUrl: string;
+            username: string;
         };
         AdmPostCountResBody: {
             /** Format: int64 */
