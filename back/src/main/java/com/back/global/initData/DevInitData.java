@@ -20,7 +20,8 @@ public class DevInitData {
                     "--package", "typescript@6.0.3",
                     "--package", "openapi-typescript@7.13.0",
                     "openapi-typescript", "http://localhost:8080/v3/api-docs/apiV1",
-                    "-o", "../front/src/global/backend/apiV1/schema.d.ts"
+                    "-o", "../front/src/global/backend/apiV1/schema.d.ts",
+                    "--properties-required-by-default"
             );
         };
     }
