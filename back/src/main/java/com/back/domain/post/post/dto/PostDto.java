@@ -4,22 +4,20 @@ import com.back.domain.post.post.entity.Post;
 
 import java.time.LocalDateTime;
 
-public record PostDto(
-        int id,
-        LocalDateTime createDate,
-        LocalDateTime modifyDate,
-        int authorId,
-        String authorName,
-        String title
-) {
+public class PostDto {
+    public final int id;
+    public final LocalDateTime createDate;
+    public final LocalDateTime modifyDate;
+    public final int authorId;
+    public final String authorName;
+    public final String title;
+
     public PostDto(Post post) {
-        this(
-                post.getId(),
-                post.getCreateDate(),
-                post.getModifyDate(),
-                post.getAuthor().getId(),
-                post.getAuthor().getName(),
-                post.getTitle()
-        );
+        this.id = post.getId();
+        this.createDate = post.getCreateDate();
+        this.modifyDate = post.getModifyDate();
+        this.authorId = post.getAuthor().getId();
+        this.authorName = post.getAuthor().getName();
+        this.title = post.getTitle();
     }
 }
